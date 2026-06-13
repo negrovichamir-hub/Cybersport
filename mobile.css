@@ -1,0 +1,45 @@
+@media (max-width: 750px) {
+    h1 {
+        font-size: 60px;
+    }
+    .div-card {
+        display: block;
+        text-align: center;
+    }
+    .card-div{
+        display: block;
+        width: 100%;   
+    }
+    .card-img {
+        display: inline-block;
+        width: 150px;
+        margin: 0 auto 15px;
+    }
+}
+@media (max-width: 600px) {
+    h1 {
+        font-size: 45px;
+    }
+}
+@media (max-width: 450px) {
+    h1 {
+        font-size: 30px;
+    }
+    .header-p {
+        font-size: 30px ;
+    }
+}
+@media (max-width:430px) {
+    .game-img {
+        width: 100%;
+    }
+    .nav-h2 {
+        font-size: 16px;
+    }
+    
+}
+@media (max-width:365px) {
+    .nav-h2 {
+        font-size: 12px;
+    }
+}

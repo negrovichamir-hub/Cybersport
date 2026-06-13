@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url(register.css);
+@import url(mobile.css);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+html {
+    scroll-behavior: smooth;
+}
+body{
+    font-family: "Roboto", sans-serif;
+    background-color: #222222;
+    
+}
+.title {
+    color: #61cef1;
+    text-align: center;
+}
+.nav-div {
+    width: 100%;
+    height: 50px;
+    box-shadow: 0 0 10px black;
+    z-index: 1000;
+    position: fixed;
+    background-color: #222222;
+}
+.nav-link {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+.link-div{
+    float: right;
+    margin-top: 15px;
+}
+.nav-h2 {
+    display: inline-block;
+    color: white;
+}
+.nav-img {
+    margin-top: 10px;
+}
+.header-img {
+    background-position: right;
+    background-repeat: no-repeat;
+    height: 800px;
+    width: 100%;
+    background-size: cover;
+    background-image: url(/Материалы_для_ученика/img/apex-legends-pathfinder-robot-emoticons-saluting-futuristic.jpg);
+    padding-left: 50px;
+    padding-top:100px ;
+}
+h1 {
+    font-size: 80px;
+    color: #4e4e4e;
+} 
+.header-p {
+    font-size: 50px;
+    color: #4e4e4e;
+    margin-top: 50px;
+}
+.div-form {
+    width: 100%;
+    height: 300px;
+    background-color:#222222;
+    box-shadow: 0 0 15px black;
+    
+}
+.form-title {
+    text-align: center;
+    color:#61cef1;
+    transform: translateY(50px);
+    font-size: 30px;
+}
+.form-hr {
+    background-color: white;
+    text-align: center;
+    width: 200px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 80px;
+}
+.banner-div {
+    width: 90%;
+    height: 120px;
+    background-color: #61cef1;
+    margin-left: auto;
+    margin-right:auto;
+    margin-top: 40px;
+}
+.banner-h2 {
+    color: white;
+    line-height: 120px;
+    margin-left: 80px;
+    font-size: 35px;
+}
+.banner-link {
+    float: right;
+    margin-right: 80px;
+    margin-top: 50px;
+    text-decoration: none;
+    background-color: black;
+    height: 40px;
+    width: 130px;
+    line-height: 40px;
+    text-align: center;
+    color: white;
+    font-size: 15px;
+}
+.header-link {
+    text-decoration: none;
+    color: white;
+    background-image: linear-gradient(50deg,#61cef1,#70fdcb);
+    width: 300px;
+    display: block;
+    height: 100px;
+    text-align: center;
+    line-height: 100px;
+    font-size: 20px;
+    margin-top: 50px
+}
+.card-img {
+    height: 120px;
+    margin-bottom: 30px;
+}
+.card-div {
+    display: inline;
+}
+.div-card {
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+.card-p {
+    color: #61cef1;
+    font-size: 20px;
+}
+.div-img {
+    width: 24%;
+    display: inline-block;
+    vertical-align: top;
+}
+.game-div {
+
+}
+.game-title {
+    color: #6befbf;
+    margin-top: 10px;
+}
+.game-img {
+    width: 49.7%;
+    height: 300px;
+    object-fit: cover;
+    display: inline-block;
+}
+.title-div {
+    color: #61cef1;
+    text-align: center;
+    font-size: 30px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+.game-hr {
+    background-color: #6befbf;
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    width: 100px;
+    border: none;
+    height: 2px;
+}
+.game-section {
+    box-shadow: 0 0 15px;
+    width: 100%;
+    padding: 15px;
+}
+.game-text {
+    width: 49.7%;
+    display: inline-block;
+    vertical-align: top;
+    color: white;
+}
+.info {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.p-info {
+    text-align: center;
+    width: 100%;
+    color: #eaeaea;
+    margin-bottom: 30px;
+}
+.discord {
+    font-size: 30px;
+    margin-bottom: 40px;
+}
